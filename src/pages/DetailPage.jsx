@@ -23,7 +23,7 @@ function DetailPage({ countries }) {
   return (
     <div className="detail-wrapper">
       <div className="detail-flag">
-        <Link to="/" className="back-button">
+        <Link to="/mod11-react-project-development/" className="back-button">
           Back
         </Link>
       </div>

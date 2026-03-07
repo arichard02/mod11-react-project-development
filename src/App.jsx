@@ -14,7 +14,7 @@ function App() {
   const [region, setRegion] = useState("");
 
   const location = useLocation();
-  const isHome = location.pathname === "/";
+  const isHome = location.pathname === "/mod11-react-project-development/";
 
   useEffect(() => {
     async function getCountryData() {

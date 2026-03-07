@@ -8,7 +8,7 @@ function HomePage({ countries }) {
         return (
           <Link
             key={country.cca3}
-            to={`/country/${country.name.common}`}
+            to={`/mod11-react-project-development/country/${country.name.common}`}
           >
             <Card
               name={country.name.common}
