@@ -112,12 +112,12 @@ function App() {
       <div className="main">
         <Routes>
           <Route
-            path="/"
+            path="/mod11-react-project-development"
             element={<HomePage countries={filteredCountries} />}
           />
 
           <Route
-            path="/country/:countryName"
+            path="/mod11-react-project-development/country/:countryName"
             element={<DetailPage countries={countries} />}
           />
         </Routes>
